@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Style"
+  short_description: "Apply your concise writing style for drafting and editing."
+  default_prompt: "Apply my writing style rules: concise, direct, active voice, no padding or banned words."
